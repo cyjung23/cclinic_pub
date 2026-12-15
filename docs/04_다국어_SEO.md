@@ -1,6 +1,6 @@
 # **CC문서: 다국어(i18n) 구조 및 SEO 구성**
 
-**기준일:** 2026-09-03
+**기준일:** 2026-12-15
 **출처:** CC표준1 §2-2, §2-5
 **참조:** README.md (문서 인덱스)
 
@@ -46,7 +46,7 @@ en/
 
 **hreflang 설정:** index.html, m/index.html, en/index.html 모두에 `<link rel="alternate" hreflang="ko">`, `<link rel="alternate" hreflang="en">`, `<link rel="alternate" hreflang="x-default">` 태그가 삽입되어 있습니다.
 
-**영문 번역 범위:** 서비스 카드 9종(결절제거 포함), 서비스 상세 패널(How It Works, Benefits, FAQ), 리뷰 6개 카테고리, 언론보도 7건, UI 텍스트(버튼, 안내문구, 폼 메시지), 메타태그(title, description, OG), JSON-LD, thank-you 페이지 전체가 영문으로 전환되었습니다.
+**영문 번역 범위:** 서비스 카드 10종(결절제거·바이오본드 포함), 서비스 상세 패널(How It Works, Benefits, FAQ), 리뷰 6개 카테고리, 언론보도 7건, UI 텍스트(버튼, 안내문구, 폼 메시지), 메타태그(title, description, OG), JSON-LD, thank-you 페이지 전체가 영문으로 전환되었습니다.
 
 **영문 가격표:** file.cclinic.kr/images/price_en.webp로 연결되어 있으며, 2026-09-03 영문 이미지로 교체·배포 완료되었습니다.
 
