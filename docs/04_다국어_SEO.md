@@ -1,12 +1,11 @@
-# **CC문서: 다국어(i18n) 구조 및 SEO 구성**
+# **다국어(i18n) 구조 및 SEO 구성**
 
 **기준일:** 2026-12-15
-**출처:** CC표준1 §2-2, §2-5
 **참조:** README.md (문서 인덱스)
 
 ---
 
-### **2-2. 다국어(i18n) 구조 (2026-04-11 신규)**
+### **다국어(i18n) 구조 (2026-04-11 신규)**
 
 영문 사이트는 모바일 페이지(m/)를 기반으로 en/ 폴더에 구축되었으며, 원페이지 구조로 시술 상세 링크 없이 자체 완결됩니다. 서비스 상세는 JSON 데이터에서 동적 로드되며, 사이드 패널로 표시됩니다.
 
@@ -53,7 +52,7 @@ en/
 **국제 환자 상담:** 기존 010 문자상담만 유지하며, WhatsApp 링크는 추가하지 않기로 결정했습니다.
 
 
-### **2-5. SEO 및 AI 크롤러 구성**
+### **SEO 및 AI 크롤러 구성**
 
 robots.txt (2026-04-11 갱신, 18개 봇 명시): 모든 주요 AI 봇(GPTBot, ChatGPT-User, OAI-SearchBot, ClaudeBot, Claude-Web, PerplexityBot, Google-Extended, Googlebot, Bingbot, BingPreview, Amazonbot, FacebookBot, meta-externalagent, Bytespider, Applebot, Applebot-Extended, cohere-ai, YouBot)에 Allow: / 설정. 레거시 Cafe24 경로 8개와 /thank-you/·/en/thank-you/ Disallow. Sitemap 2건(sitemap.xml, llms.txt) 선언.
 
