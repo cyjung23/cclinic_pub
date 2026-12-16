@@ -57,9 +57,9 @@ en/
 
 robots.txt (2026-04-11 갱신, 18개 봇 명시): 모든 주요 AI 봇(GPTBot, ChatGPT-User, OAI-SearchBot, ClaudeBot, Claude-Web, PerplexityBot, Google-Extended, Googlebot, Bingbot, BingPreview, Amazonbot, FacebookBot, meta-externalagent, Bytespider, Applebot, Applebot-Extended, cohere-ai, YouBot)에 Allow: / 설정. 레거시 Cafe24 경로 8개와 /thank-you/·/en/thank-you/ Disallow. Sitemap 2건(sitemap.xml, llms.txt) 선언.
 
-JSON-LD 스키마 (5종): FAQPage(8개 시술 페이지 × FAQ 총 94개), MedicalProcedure(8개), LocalBusiness, Person, WebSite. Schema Validator 검증 시 오류 0건.
+JSON-LD 스키마 (5종): FAQPage(10개 시술 페이지 × FAQ 총 112개), MedicalProcedure(시술 페이지 10개 각 1개 + 메인 페이지 8개), LocalBusiness, Person, WebSite. Schema Validator 검증 시 오류 0건.
 
-OpenGraph 태그: og:image → [https://cclinic.kr/images/og-image.jpg](https://cclinic.kr/images/og-image.jpg), og:type, og:title, og:description 설정 완료. 10개 HTML 파일에 참조. 영문 페이지(en/index.html)에는 og:locale=“en\_US”, og:title=“Charm Clinic Seoul \- Non-Steroidal Adipocytolysis Injection” 별도 설정.
+OpenGraph 태그: og:image → [https://cclinic.kr/images/og-image.jpg](https://cclinic.kr/images/og-image.jpg), og:type, og:title, og:description 설정 완료. 13개 HTML 파일에 참조(메인·/m/·/en/·시술 페이지 10개, /reviews/·/media/는 미설정, 2026-12-16 확인). 영문 페이지(en/index.html)에는 og:locale=“en\_US”, og:title=“Charm Clinic Seoul \- Non-Steroidal Adipocytolysis Injection” 별도 설정.
 
 hreflang 태그: index.html, m/index.html, en/index.html에 ko, en, x-default 3개 언어 태그 설정 완료. sitemap.xml에 en/ 엔트리 추가 완료. llms.txt에 영문 사이트 항목 추가 완료.
 
