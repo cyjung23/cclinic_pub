@@ -24,7 +24,7 @@ en/
 
 │   ├── services-index.json
 
-│   ├── services/         (8개: fatgraft, adhesion, eyelid, faceline, vline, powerline, cellulite, striae)
+│   ├── services/         (10개: fatgraft, adhesion, biobond, eyelid, faceline, vline, powerline, nodule, cellulite, striae)
 
 │   ├── reviews/          (6개: fatgraft, adhesion, eyelid, faceline, vline, powerline)
 
