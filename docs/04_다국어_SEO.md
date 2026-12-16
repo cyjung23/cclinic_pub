@@ -55,7 +55,7 @@ en/
 
 ### **2-5. SEO 및 AI 크롤러 구성**
 
-robots.txt (2026-03-17 갱신): 모든 주요 AI 봇(GPTBot, ChatGPT-User, OAI-SearchBot, ClaudeBot, Claude-Web, PerplexityBot, Google-Extended, Googlebot, Bingbot, BingPreview, Amazonbot, FacebookBot, meta-externalagent, Bytespider, Applebot, Applebot-Extended, cohere-ai, YouBot)에 Allow: / 설정. 레거시 Cafe24 경로 8개와 /thank-you/ Disallow. Sitemap 2건(sitemap.xml, llms.txt) 선언.
+robots.txt (2026-04-11 갱신, 18개 봇 명시): 모든 주요 AI 봇(GPTBot, ChatGPT-User, OAI-SearchBot, ClaudeBot, Claude-Web, PerplexityBot, Google-Extended, Googlebot, Bingbot, BingPreview, Amazonbot, FacebookBot, meta-externalagent, Bytespider, Applebot, Applebot-Extended, cohere-ai, YouBot)에 Allow: / 설정. 레거시 Cafe24 경로 8개와 /thank-you/·/en/thank-you/ Disallow. Sitemap 2건(sitemap.xml, llms.txt) 선언.
 
 JSON-LD 스키마 (5종): FAQPage(8개 시술 페이지 × FAQ 총 94개), MedicalProcedure(8개), LocalBusiness, Person, WebSite. Schema Validator 검증 시 오류 0건.
 
